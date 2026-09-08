@@ -39,7 +39,6 @@ bingo
 bison
 bitty
 bless
-blind
 blitz
 bloat
 bluer
@@ -207,7 +206,6 @@ iliac
 imply
 ingot
 jetty
-joist
 juicy
 junta
 junto
@@ -243,7 +241,6 @@ missy
 mocha
 moody
 moron
-mound
 mower
 mucus
 muddy
@@ -326,7 +323,6 @@ river
 roast
 roger
 rotor
-ruler
 rumor
 sadly
 safer
@@ -467,7 +463,6 @@ viper
 virus
 vista
 vomit
-wager
 waive
 warty
 welch
@@ -673,7 +668,4 @@ humph
 sissy
 rebut
 cigar
-beige
-soupy
 aster
-liven
